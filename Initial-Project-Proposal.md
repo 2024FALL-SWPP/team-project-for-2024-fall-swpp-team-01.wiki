@@ -113,9 +113,9 @@
 
 | 스크린샷 | 설명 |
 | -------- | ---- |
-| ![새 게임 시작 화면](images/Load_Save_Example.png) | 새로운 게임을 시작하거나 저장된 게임을 불러오는 화면 |
-| ![기본 전투 화면](images/asdf.png) | 기본 전투 화면 |
-| ![캐릭터 상태 창](https://github.com/CurlyKkoma/2024-fall-swpp-team-01/blob/main/images/Load_Save_Example.png?raw=true) | 캐릭터 상태를 볼 수 있는 인벤토리 |
+| ![새 게임 시작 화면](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/ExampleSaveLoad.png?raw=true) | 새로운 게임을 시작하거나 저장된 게임을 불러오는 화면 |
+| ![기본 전투 화면](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/ExamplePlayerScreen.png?raw=true) | 기본 전투 화면 |
+| ![캐릭터 상태 창](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/ExampleCharacterStatus.png?raw=true) | 캐릭터 상태를 볼 수 있는 인벤토리 |
 
 ---
 
