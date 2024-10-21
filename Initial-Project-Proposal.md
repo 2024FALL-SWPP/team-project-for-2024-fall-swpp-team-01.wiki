@@ -1,4 +1,5 @@
 # [조선소울]
+<img src="https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/TeamTitle.png?raw=true" alt="조선소울" width="50%">
 
 **팀명: 도깨비**  
 **작성일: 2024.10.07.**  
