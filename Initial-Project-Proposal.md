@@ -1,5 +1,5 @@
 # [조선소울]
-<img src="https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/TeamTitle.png?raw=true" alt="조선소울" width="50%">
+<img src="https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/Docs/Images/TeamTitle.png?raw=true" alt="조선소울" width="50%">
 
 **팀명: 도깨비**  
 **작성일: 2024.10.07.**  
@@ -158,9 +158,9 @@
 
 | 스크린샷 | 설명 |
 | -------- | ---- |
-| ![새 게임 시작 화면](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/ExampleLoadSave.png?raw=true) | 새로운 게임을 시작하거나 저장된 게임을 불러오는 화면 |
-| ![기본 전투 화면](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/ExamplePlayScreen.png?raw=true) | 기본 전투 화면 |
-| ![캐릭터 상태 창](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/images/ExampleCharacterStatus.png?raw=true) | 캐릭터 상태를 볼 수 있는 인벤토리 |
+| ![새 게임 시작 화면](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/Docs/Images/ExampleLoadSave.png?raw=true) | 새로운 게임을 시작하거나 저장된 게임을 불러오는 화면 |
+| ![기본 전투 화면](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/Docs/Images/ExamplePlayScreen.png?raw=true) | 기본 전투 화면 |
+| ![캐릭터 상태 창](https://github.com/2024FALL-SWPP/team-project-for-2024-fall-swpp-team-01/blob/main/Docs/Images/ExampleCharacterStatus.png?raw=true) | 캐릭터 상태를 볼 수 있는 인벤토리 |
 
 **[시작 화면]**
 
